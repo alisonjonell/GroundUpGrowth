@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>GroundUpGrowth | Growth and marketing strategy simulator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Save time. Calculate. Question. Strategize. Then, invest. A free growth and marketing strategy simulator for small businesses, startups and subscription companies.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Site">
+      <a class="brand" href="#welcome" aria-label="GroundUpGrowth, back to the introduction">
+        <svg class="mark" viewBox="0 0 64 64" width="40" height="40" aria-hidden="true">
+          <rect width="64" height="64" rx="18" fill="var(--green)"/>
+          <rect x="13" y="38" width="8" height="13" rx="2" fill="#171717"/>
+          <rect x="26" y="29" width="8" height="22" rx="2" fill="#171717"/>
+          <rect x="39" y="20" width="8" height="31" rx="2" fill="#171717"/>
+          <path d="M43 17c0-6 4-10 10-10 0 6-4 10-10 10z" fill="var(--pink)"/>
+        </svg>
+        <span class="wordmark">GroundUpGrowth</span>
+      </a>
+      <p class="tagline">Save time. Calculate. Question. Strategize. Then, invest.</p>
+      <nav id="nav" aria-label="Main"></nav>
+      <div class="side-foot">
+        <a href="#welcome">Back to introduction</a>
+        <p>Everything runs in your browser. Nothing you enter is sent anywhere.</p>
+        <p id="save-note" class="muted">Saved on this device</p>
+      </div>
+    </aside>
+
+    <div class="topbar">
+      <button type="button" id="menu-btn" class="menu-btn" aria-controls="sidebar" aria-expanded="false" aria-label="Menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <a class="wordmark brand-top" href="#welcome">GroundUpGrowth</a>
+    </div>
+    <div class="scrim" id="scrim"></div>
+
+    <main class="main" id="view" tabindex="-1"></main>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><p style="padding:2rem">GroundUpGrowth needs JavaScript to run its calculations. All of it happens in your browser.</p></noscript>
+
+  <script src="js/format.js"></script>
+  <script src="js/metrics.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/model.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/scenarios.js"></script>
+  <script src="js/forecast.js"></script>
+  <script src="js/goals.js"></script>
+  <script src="js/advisor.js"></script>
+  <script src="js/reports.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
